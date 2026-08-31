@@ -57,6 +57,7 @@ print(type(dict1))
 print(len(dict1))
 print(dict1[1])
 print(dict1[10.21])
+print(dict1["hello"])
 
 print("-----------------------------------------------------")
 

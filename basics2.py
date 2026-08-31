@@ -88,8 +88,8 @@ my_function()
 
 print("---------Operators-------------")
 
-x = 15
-y = 4
+x = 11
+y = 2
 
 print(x + y)
 print(x - y)

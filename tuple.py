@@ -5,8 +5,10 @@ print(len(tuple1))
 print(tuple1[2:4])
 print(tuple1.count(123))
 print(tuple1.index(123))
+print(tuple1[0])
 
-print("-------------------------------------------")
+
+print("-----------------------STRING--------------------")
 #STRING
 
 name = "I love India "
@@ -22,6 +24,7 @@ print(name.upper())
 print(name.capitalize())
 print(name.replace("i","y"))
 print(name.count("e"))
+print(name.replace("love","prem"))
 
 print("--------------------------------------------------")
 
@@ -51,5 +54,5 @@ print(s.split("a"))
 
 print("----------------------------------------------------")
  
-list1 = ['hello', ' my', ' name', ' is','lavany']
+list1 = ['hello', ' my', ' name', ' is',' lavany',' 22']
 print("".join(list1))
