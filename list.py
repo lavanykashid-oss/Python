@@ -101,6 +101,34 @@ print("------------------------List----------------------------")
 # print([i  for i in range(1,101) if i%2==0])
 # print([i  for i in range(1,101) if i%2!=0])
 
+list1 =  ["abhi","yash","rahul","aman","yash","rohit","abhi","priya"]
+# freq = {}
+
+# for name in list1:
+#     if name not in freq :
+#         freq[name] = 1
+#     else:
+#         freq[name] += 1
+
+# print(freq)
+
+# print("-----------------------------------------------------------------------")
+
+# s = "I Love My Indiaa" 
+# freq = {}
+
+# for name in s:
+#     if name not in freq :
+#         freq[name] = 1
+#     else:
+#         freq[name] += 1
+
+# print(freq)
+
+# print("---------------------------------------------------------------------------------")
+
+
+
 
 print("----------------------List Task------------------")
 print("**********************************************************")
@@ -112,6 +140,7 @@ print("**********************************************************")
 #     length = len(i)
 #     print(i,length)
 print([len(i) for i in ["rahul","Ram","Neha","Amit","Om"] ] )
+
 print("**********************************************************")
 
 # n = input("Enter the list:").split()
@@ -122,7 +151,9 @@ print("**********************************************************")
 #         l2.append(i)
 # print(l2)
 print([i for i in ["rahul","Ram","Neha","Amit","Om"] if len(i)>3] )
+
 print("**********************************************************")
+
 n = input("Enter the list:").lower()
 n1 = n.split()
 l3=[]

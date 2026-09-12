@@ -68,3 +68,26 @@ def line1000():
         print(100)
     code100()
 line1000()
+
+print("--------------------- function inside function----------------------")
+
+def outer():
+    print("helo i am outer")
+    def inner():
+        print("i am inner function")
+
+    inner()
+outer()
+
+print("--------------------lamda----------------------")
+
+ans=lambda no: no*no
+print("square of no:",ans(5))
+
+ans=lambda no1,no2: no1+no2
+print("addition:",ans(5,9))
+
+print("add:",(lambda no: no + 10)(12))
+
+ans  = lambda no : "even" if no%2==0 else "odd"
+print("even or odd:",ans(59))
